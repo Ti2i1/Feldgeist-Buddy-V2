@@ -9,9 +9,21 @@
   <img alt="Hardware revision A" src="https://img.shields.io/badge/Hardware-Rev.%20A-386641">
   <img alt="ESP32-S3" src="https://img.shields.io/badge/MCU-ESP32--S3-2d6a4f">
   <img alt="Four-layer PCB" src="https://img.shields.io/badge/PCB-4%20Layers-386641">
-  <img alt="Project status: prototype pending" src="https://img.shields.io/badge/Status-Prototype%20pending-d4a373">
+  <img alt="Project status: work in progress" src="https://img.shields.io/badge/Status-Work%20in%20progress-d4a373">
 </p>
 
+> [!IMPORTANT]
+> **Work in Progress — Temporary Licensing Review (December 2, 2026)**
+>
+> I am currently in contact with SamacSys / Supplyframe to clarify the redistribution permissions for third-party symbols, footprints and 3D models used in Feldgeist Buddy V2.
+>
+> At their request, the KiCad project files, component libraries and PCB images are being temporarily removed from the current public version of this repository while their team reviews the licensing terms.
+>
+> **Development is continuing as usual.** All design files and images are retained locally, and the original hardware design remains licensed under CERN-OHL-W-2.0.
+>
+> I intend to make the affected files available again once the licensing questions have been resolved. Thank you for your understanding!
+
+<!-- Temporarily hidden during licensing review. Restore when cleared.
 <table>
   <tr>
     <td width="50%" align="center"><img src="docs/images/3D_RENDER_FRONT.png" alt="KiCad 3D render of the component side" width="100%"><br><sub>Front · Component side</sub></td>
@@ -20,6 +32,7 @@
 </table>
 
 <p align="center"><sub>Revision A — KiCad renders, not photographs of an assembled prototype. Some component models are not shown.</sub></p>
+-->
 
 ## About the project
 
@@ -69,6 +82,7 @@ The following specifications describe the current design, **not measured prototy
 
 The layout is the result of several iterations of component selection, placement, routing and design review. The goal is to fit a complete embedded system onto a small circular board without relying on separate development modules for every subsystem.
 
+<!-- Temporarily hidden during licensing review.
 <table>
   <tr>
     <td width="50%" align="center"><img src="docs/images/F_CU_CLEAN.png" alt="Front copper layout" width="100%"><br><sub>Front copper · F.Cu</sub></td>
@@ -84,14 +98,16 @@ The layout is the result of several iterations of component selection, placement
 | ![Front layout with other layers visible](docs/images/F_CU.png) | ![Back layout with other layers visible](docs/images/B_CU.png) |
 
 </details>
+-->
 
-The schematic is divided into separate MCU, power and peripheral sheets. The source files are maintained in the [`Kicad/`](Kicad/) directory.
+The schematic is divided into separate MCU, power and peripheral sheets. The source files are maintained locally in the `Kicad/` directory and are temporarily unavailable for public download.
 
 <details>
 <summary>Schematic overview — Rev. A</summary>
 
-The screenshots show engineering revision A; some sheet headings reflect earlier design iterations. As disclosed in the grant application, the initial concept explored shot counting and motion logging. The current prototype is intended as a standalone keychain for general motion sensing, activity tracking and embedded experiments.
+The temporarily withheld screenshots show engineering revision A; some sheet headings reflect earlier design iterations. As disclosed in the grant application, the initial concept explored shot counting and motion logging. The current prototype is intended as a standalone keychain for general motion sensing, activity tracking and embedded experiments.
 
+<!-- Temporarily hidden during licensing review.
 | System overview | Microcontroller |
 | --- | --- |
 | ![System overview](docs/images/SCHEMATIC_MAIN.png) | ![MCU schematic](docs/images/SCHEMATIC_MCU.png) |
@@ -99,6 +115,7 @@ The screenshots show engineering revision A; some sheet headings reflect earlier
 | Peripherals | Power |
 | --- | --- |
 | ![Peripheral schematic](docs/images/SCHEMATIC_PERIPHERALS.png) | ![Power schematic](docs/images/SCHEMATIC_POWER.png) |
+-->
 
 </details>
 
@@ -122,6 +139,8 @@ The screenshots show engineering revision A; some sheet headings reflect earlier
 The next milestone is to manufacture a first prototype and establish whether the hardware works as intended. After that, I plan to develop the companion applications and enclosure, learn from the first revision and document the results.
 
 ## Repository structure
+
+The following structure is retained locally; the affected design files and images are temporarily being withdrawn from public access.
 
 ```text
 Feldgeist-Buddy-V2/
