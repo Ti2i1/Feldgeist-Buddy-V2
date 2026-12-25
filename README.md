@@ -2,8 +2,7 @@
 
 A compact, programmable handheld and keychain based on a custom ESP32-S3 board, with motion sensing, a round display interface and battery power.
 
-> [!WARNING]
-> **Hardware Rev. A — work in progress.** The board has not been manufactured or tested. The ECAD library migration is complete for the identified imported component symbols and footprints, but electrical and mechanical review is still required. Do not send this revision for fabrication yet.
+**Hardware Rev. A — Work in progress.** Electrical and mechanical validation pending; not ready for fabrication.
 
 | Front | Back |
 | --- | --- |
