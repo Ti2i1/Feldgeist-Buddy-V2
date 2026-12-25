@@ -61,6 +61,8 @@ The intended firmware includes a simple interactive companion, step counting, mo
 
 Open `Kicad/Mgb/Mgb.kicad_pro` in KiCad 10. The local project library tables reference `Kicad/Libraries/`; install the official KiCad libraries separately.
 
+Review-only manufacturing exports (Gerber, drill, BOM and placement): [Rev. A manufacturing review](manufacturing/rev-a-review/README.md). These files are **not released for fabrication or assembly**.
+
 ## Repository layout
 
 ```text
@@ -73,6 +75,8 @@ Kicad/
 docs/
 ├── images/          # Layout, schematic and 3D views
 └── render-tools/    # Rendering and model generation tools
+manufacturing/
+└── rev-a-review/    # Review-only manufacturing exports
 LICENSES/           # MIT and CC BY 4.0 texts
 ```
 

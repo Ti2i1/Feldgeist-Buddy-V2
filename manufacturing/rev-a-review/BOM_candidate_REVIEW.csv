@@ -1,0 +1,59 @@
+Comment,Designator,Footprint,LCSC Part #
+1 µF,C15,Capacitor_SMD:C_0402_1005Metric,C52923
+1 µF,C16,Capacitor_SMD:C_0402_1005Metric,C52923
+1 µF,C17,Capacitor_SMD:C_0402_1005Metric,C52923
+10 µF,C25,Capacitor_SMD:C_0603_1608Metric,C96446
+22uF,C27,Capacitor_SMD:C_0603_1608Metric,
+0.1uF,C52,Capacitor_SMD:C_0402_1005Metric,
+0.1uF,C53,Capacitor_SMD:C_0402_1005Metric,
+0.1uF,C62,Capacitor_SMD:C_0402_1005Metric,
+0.1uF,C63,Capacitor_SMD:C_0402_1005Metric,
+22µF,C64,Capacitor_SMD:C_0805_2012Metric,C45783
+47 µF,C65,Capacitor_SMD:C_1206_3216Metric,C96123
+0.1uF,C66,Capacitor_SMD:C_0402_1005Metric,
+0.1uF,C67,Capacitor_SMD:C_0402_1005Metric,
+0.1uF,C73,Capacitor_SMD:C_0402_1005Metric,
+2.2uF,C74,Capacitor_SMD:C_0402_1005Metric,
+GREEN,D4,LED_SMD:LED_0603_1608Metric,C2289
+D_Schottky,D9,Diode_SMD:D_SOD-123,C8598
+D_TVS,D10,Feldgeist:ESD441DPLR,C22427765
+BQ25185DLHR,IC4,Package_DFN_QFN:Texas_DLH0010A_WSON-10-1EP_2.2x2mm_P0.4mm_EP0.9x1.5mm,
+USB_C_Receptacle_USB2.0_16P,J12,Connector_USB:USB_C_Receptacle_JAE_DX07S016JA1R1500,
+Conn_01x15_Pin,Jrd1,Feldgeist:AFC07-S15ECA-00,C262588
+1uH,L6,Inductor_SMD:L_1008_2520Metric,C1882521
+ZTS6117,MIC1,Feldgeist:ZTS6117,
+AO3400A,Q2,Package_TO_SOT_SMD:SOT-23,
+511kΩ,R6,Resistor_SMD:R_0603_1608Metric,
+91kΩ,R7,Resistor_SMD:R_0603_1608Metric,
+680kΩ,R8,Resistor_SMD:R_0603_1608Metric,
+5.1 kΩ,R10,Resistor_SMD:R_0603_1608Metric,C23186
+470kΩ,R11,Resistor_SMD:R_0603_1608Metric,
+5.1 kΩ,R17,Resistor_SMD:R_0603_1608Metric,C23186
+18kΩ,R20,Resistor_SMD:R_0603_1608Metric,
+10kΩ,R45,Resistor_SMD:R_0402_1005Metric,
+4.7kΩ,R50,Resistor_SMD:R_0402_1005Metric,
+4.7kΩ,R51,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R52,Resistor_SMD:R_0402_1005Metric,
+2.2kΩ,R53,Resistor_SMD:R_0603_1608Metric,
+10kΩ,R54,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R55,Resistor_SMD:R_0402_1005Metric,
+4.7kΩ,R56,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R57,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R58,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R59,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R60,Resistor_SMD:R_0402_1005Metric,
+4.7kΩ,R61,Resistor_SMD:R_0402_1005Metric,
+12Ω,R62,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R65,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R66,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R67,Resistor_SMD:R_0402_1005Metric,
+1.8kΩ,R68,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R69,Resistor_SMD:R_0402_1005Metric,
+10kΩ,R70,Resistor_SMD:R_0402_1005Metric,
+SW_DPST_x2,SW5,Button_Switch_SMD:SW_SPST_TS-1088-xR020,C720477
+SW_SPDT,SW8,Feldgeist:SSAJ110100,C160863
+SW_SPDT,SW11,Feldgeist:SSAJ110100,C160863
+ESP32-S3-MINI-1,U2,RF_Module:ESP32-S2-MINI-1,
+USBLC6-2P6,U3,Package_TO_SOT_SMD:SOT-666,
+LSM6DSV32XTR,U9,Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,
+TPS631000DRLR,U10,Package_TO_SOT_SMD:SOT-583-8,
