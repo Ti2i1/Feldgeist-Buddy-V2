@@ -1,14 +1,21 @@
 # Feldgeist Buddy V2
 
+[![Hardware revision: A](https://img.shields.io/badge/Hardware-Rev.%20A-287D6E?style=flat-square)](#hardware)
+[![Status: Work in progress](https://img.shields.io/badge/Status-Work%20in%20progress-D59536?style=flat-square)](#development-status)
+[![KiCad 10](https://img.shields.io/badge/KiCad-10-426DA9?style=flat-square)](Kicad/Mgb/Mgb.kicad_pro)
+[![Hardware license: CERN-OHL-W-2.0](https://img.shields.io/badge/Hardware%20license-CERN--OHL--W--2.0-7258A5?style=flat-square)](LICENSE)
+
 A compact, programmable handheld and keychain based on a custom ESP32-S3 board, with motion sensing, a round display interface and battery power.
 
 **Hardware Rev. A — Work in progress.** Electrical and mechanical validation pending; not ready for fabrication.
 
+<p align="center">
+  <img src="docs/images/3D_RENDER_PERSPECTIVE.png" alt="Feldgeist Buddy V2 PCB, perspective view" width="760">
+</p>
+
 | Front | Back |
 | --- | --- |
 | ![Front of PCB](docs/images/3D_RENDER_FRONT.png) | ![Back of PCB](docs/images/3D_RENDER_BACK.png) |
-
-![Oblique PCB render](docs/images/3D_RENDER_PERSPECTIVE.png)
 
 *KiCad renders of the design, not prototype photographs. The renders combine official KiCad STEP models with eleven independently created project models. Custom geometry is still a visual approximation and not a certified mechanical fit reference.*
 
@@ -64,7 +71,9 @@ Kicad/
 ├── VALIDATION.txt
 └── footprint_map.json
 docs/
-└── images/          # Layout, schematic and 3D views
+├── images/          # Layout, schematic and 3D views
+└── render-tools/    # Rendering and model generation tools
+LICENSES/           # MIT and CC BY 4.0 texts
 ```
 
 ## License
