@@ -1,0 +1,23 @@
+KiCad 10.0.8 validation
+=======================
+Original vs migrated schematic hierarchy:
+  70 vs 70 components; reference and value maps identical.
+  66 vs 66 named nets; all per-net (reference, pin number) lists identical.
+  37 custom-symbol pin anchors preserved (11 charger, 8 converter, 14 IMU, 4 microphone).
+  No wire objects intentionally modified.
+  New symbol library and 5 new footprint files successfully parsed by KiCad CLI upgrade.
+  ERC with explicit standard-library mappings in temporary validation copies:
+  Original: 1 error, 24 warnings (original custom libraries not installed).
+  Migrated: 1 error, 11 warnings.
+  Same error: unconnected #FLG012 pin 1.
+  Remaining warnings: modified stock symbols, missing switch units, unspecified microphone pin types.
+  ERC does not verify physical footprints or PCB routing.
+  PCB migration: 91 footprint instances, 711 track/via objects retained.
+  Before: 20 errors, 312 warnings, 0 unconnected items.
+  After replacement and zone refill: 18 errors, 303 warnings, 0 unconnected items.
+  8 courtyard overlaps, 5 copper-edge errors, 5 graphic/barcode clearance errors remain.
+  No fabrication release.
+  Two switch footprints are explicitly mechanical REVIEW drafts.
+
+3D model update: 12 board footprint instances linked to 11 project-created models.
+13 distinct official KiCad STEP models retained. PCB S-expression content compared to previous revision: identical except model nodes. No copper, pad, placement or zone changes. DRC status unchanged; no fabrication release.

@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Feldgeist")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/Feldgeist.pretty")(options "")(descr "Feldgeist datasheet-based footprints")) (lib (name "PogoPins")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/PogoPins.pretty")(options "")(descr "Existing user-owned pogo pad library")))
